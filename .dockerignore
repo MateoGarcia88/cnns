@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+outputs/
+models/
+.git/
+.gitignore
+.vscode/
+.idea/
+.DS_Store
